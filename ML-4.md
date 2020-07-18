@@ -52,6 +52,8 @@ Did the performance change?
 
 ### Code:
 
+Initially for the given source code, we read the cifar10 data and then split the data into train and test datasets. We then normalize the data and change the categorical data to numerical data. Then initialization of the model is done followed by compiling it, fitting it and evaluating the model. The output is as shown below.
+
 ![image](https://user-images.githubusercontent.com/60166586/87726731-3e6b0400-c785-11ea-909b-3b7ec565de0f.png)
 
 ![image](https://user-images.githubusercontent.com/60166586/87726772-4f1b7a00-c785-11ea-8e9d-d40b7915dc99.png)
