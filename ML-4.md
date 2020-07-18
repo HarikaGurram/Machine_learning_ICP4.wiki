@@ -58,6 +58,17 @@ Initially for the given source code, we read the cifar10 data and then split the
 
 ![image](https://user-images.githubusercontent.com/60166586/87726772-4f1b7a00-c785-11ea-8e9d-d40b7915dc99.png)
 
+Now as for the assignment, another model is created to which additional layers are added:
+
+Conv2D layer is activation: Relu output-shape 64 feature maps with a size of 3×3
+Dropout layer 0.2
+Conv2D layer is activation: Relu output-shape 128 feature maps with a size of 3×3
+MaxPooling2D layer of pool size (2,2)
+Flatting the layer
+1024 neurons in the dense layer, activation: Relu and dropout of 0.2
+512 neurons in the dense layer, activation: Relu and dropout of 0.2
+output layer of activation function softmax to generate the predicted outputs.
+
 ![image](https://user-images.githubusercontent.com/60166586/87726798-5b073c00-c785-11ea-894d-a7735a2a8026.png)
 
 ![image](https://user-images.githubusercontent.com/60166586/87726809-635f7700-c785-11ea-847e-d4c55a7968d8.png)
