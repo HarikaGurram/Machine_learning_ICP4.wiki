@@ -62,6 +62,7 @@ Initially for the given source code, we read the cifar10 data and then split the
 
 ![image](https://user-images.githubusercontent.com/60166586/87726809-635f7700-c785-11ea-847e-d4c55a7968d8.png)
 
+After adding the layers, the accuracy have reduced by approximately. It can be deduced that, with addition of extra layers which map different features, the complexity of model increases, that reduces the accuracy.
 
 ### Task-2,3:
 
@@ -69,7 +70,7 @@ Initially for the given source code, we read the cifar10 data and then split the
 
 3.Visualize Loss and Accuracy using the history object
 
-### Code:
+### Code: For this, we are using predict_classes() to preditct the test image that is passed and we run a a loop to take 4 test images and print their prediction.
 
 ![image](https://user-images.githubusercontent.com/60166586/87726821-6a868500-c785-11ea-9f20-864aaeecf67a.png)
 
